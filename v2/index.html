@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Eyon | Understand their day</title>
+<meta name="description" content="Eyon is a family-care camera concept that tells you what it saw, and what it missed.">
+<link rel="preload" href="../fonts/ranade-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="v2.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<header class="nav">
+  <div class="container nav__row">
+    <a class="brand" href="#top" aria-label="Eyon home">Eyon <span class="brand__ar" lang="ar" dir="rtl">عيون</span></a>
+    <nav class="nav__links" aria-label="Page">
+      <a href="#how" data-i18n="nav_how">How it works</a>
+      <a href="#alerts" data-i18n="nav_alerts">Alerts</a>
+      <a href="#questions" data-i18n="nav_q">Questions</a>
+      <button class="lang" id="lang" type="button" aria-label="Switch language"><span lang="ar">العربية</span></button>
+      <a class="btn btn--sm" href="#join" data-i18n="nav_join">Join the early list</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="container hero__grid2">
+    <div class="hero__text">
+      <p class="eyebrow" data-i18n="eyebrow">Family-care camera · concept</p>
+      <h1 data-i18n="h1">Understand their day.</h1>
+      <p class="lead" data-i18n="lead">A family-care camera that says what it saw and what it missed.</p>
+      <div class="actions">
+        <a class="btn" href="#join" data-i18n="cta">Join the early list</a>
+        <a class="textlink" href="#how" data-i18n="cta2">See how it reads a day</a>
+      </div>
+      <ul class="chips" aria-label="Key ideas">
+        <li data-i18n="chip1">SIM, not Wi-Fi</li>
+        <li data-i18n="chip2">Arabic and English</li>
+        <li data-i18n="chip3">Shows its gaps</li>
+      </ul>
+    </div>
+
+    <div class="demo" data-demo>
+      <svg class="device" viewBox="0 0 180 230" role="img" aria-label="Concept sketch of the Eyon camera">
+        <ellipse cx="90" cy="214" rx="56" ry="9" class="dv-shadow"/>
+        <rect x="64" y="168" width="52" height="40" rx="10" class="dv-stand"/>
+        <rect x="14" y="14" width="152" height="168" rx="44" class="dv-body"/>
+        <rect x="30" y="30" width="120" height="104" rx="30" class="dv-face"/>
+        <circle cx="90" cy="82" r="38" class="dv-ring"/>
+        <circle cx="90" cy="82" r="27" class="dv-lens"/>
+        <circle cx="80" cy="72" r="7" class="dv-glint"/>
+        <circle cx="132" cy="46" r="4.5" class="dv-led"/>
+        <rect x="52" y="148" width="76" height="8" rx="4" class="dv-grille"/>
+      </svg>
+
+      <div class="phone" role="group" aria-label="Sample day on a phone, fictional data">
+        <div class="phone__bar">
+          <span class="phone__title" data-i18n="p_title">Eyon · Sample day</span>
+          <span class="phone__tag" data-i18n="p_fict">Fictional data</span>
+        </div>
+        <div class="phone__top">
+          <output class="clock num" id="clock">08:00</output>
+          <div class="status" id="status" data-state="ok"><span class="status__dot"></span><span id="statusText">Observing</span></div>
+        </div>
+        <p class="status__sub" id="statusSub"></p>
+
+        <div class="mini" dir="ltr" aria-hidden="true">
+          <i class="mini__fill" id="miniFill"></i>
+          <i class="mini__gap" style="--a:20.8;--b:26"></i>
+          <i class="mini__gap" style="--a:54.2;--b:57.3"></i>
+          <i class="mini__ev" style="--t:29.2"></i>
+          <i class="mini__ev mini__ev--b" style="--t:52.9"></i>
+          <i class="mini__head" id="miniHead"></i>
+        </div>
+        <div class="mini__axis num" dir="ltr" aria-hidden="true"><span>08:00</span><span>12:00</span><span>16:00</span></div>
+
+        <div class="ctrl">
+          <button class="btn btn--sm btn--quiet" id="play" type="button">Pause</button>
+          <input class="scrub" id="scrub" type="range" min="0" max="480" step="1" value="0" aria-label="Move through the day">
+        </div>
+
+        <dl class="rows rows--tight num">
+          <div><dt data-i18n="d_ass">Assessable so far</dt><dd id="assess">0h 00m</dd></div>
+          <div><dt data-i18n="d_not">Not assessable</dt><dd id="notass">0m</dd></div>
+        </dl>
+        <ol class="feed" id="feed"></ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="says" aria-labelledby="says-h">
+  <div class="container">
+    <h2 id="says-h" data-i18n="says_h">Two ways to say the same afternoon.</h2>
+    <div class="says__grid">
+      <article class="says__card says__card--old" data-reveal>
+        <p class="tag" data-i18n="says_old_t">A typical summary</p>
+        <p class="quote" data-i18n="says_old">“Nothing happened. All good today.”</p>
+        <p class="small" data-i18n="says_old_n">Sounds calm. It can’t say what it didn’t see.</p>
+      </article>
+      <article class="says__card says__card--new" data-reveal style="--i:1">
+        <p class="tag" data-i18n="says_new_t">Eyon</p>
+        <p class="quote" data-i18n="says_new">“No urgent event was detected in the 7h 20m we could see. 40m were not assessable.”</p>
+        <p class="small" data-i18n="says_new_n">Less soothing. More true.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="container how__grid">
+    <div class="how__head">
+      <h2 data-i18n="how_h">Every line points to a clip.</h2>
+      <p class="lead" data-i18n="how_lead">Ask in your own words. Eyon answers from the footage, and says when it can’t.</p>
+    </div>
+    <div class="how__stack">
+      <article class="card ask" data-reveal data-ask>
+        <h3 data-i18n="ask_h">Ask your camera</h3>
+        <div class="ask__chips" role="group" aria-label="Sample questions">
+          <button type="button" class="qchip" data-q="1" aria-pressed="true">When did she last eat?</button>
+          <button type="button" class="qchip" data-q="2" aria-pressed="false">Did anyone come when she cried?</button>
+          <button type="button" class="qchip" data-q="3" aria-pressed="false">Was she asleep at 11?</button>
+        </div>
+        <p class="q" id="askQ"></p>
+        <p class="a" id="askA" aria-live="polite"></p>
+        <p class="small" data-i18n="ask_note">Sample answers, written by hand for this demo.</p>
+      </article>
+
+      <article class="card" data-reveal style="--i:1">
+        <h3 data-i18n="cov_h">Coverage, at a glance</h3>
+        <dl class="rows">
+          <div><dt data-i18n="cov1">Camera online</dt><dd data-i18n="yes">Yes</dd></div>
+          <div><dt data-i18n="cov2">View usable</dt><dd data-i18n="yes">Yes</dd></div>
+          <div><dt data-i18n="cov3">Child visible</dt><dd data-i18n="cov3v">No, last seen 12:20</dd></div>
+          <div><dt data-i18n="cov4">Alerts can reach you</dt><dd data-i18n="yes">Yes</dd></div>
+        </dl>
+        <p class="small" data-i18n="cov_note">Online is not the same as seeing. Eyon shows them separately.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alerts" id="alerts">
+  <div class="container alerts__grid">
+    <div class="how__head">
+      <h2 data-i18n="al_h">Four kinds of moment. Four kinds of message.</h2>
+      <p class="lead" data-i18n="al_lead">Eyon only interrupts you when it should, and never hides that it can’t see.</p>
+    </div>
+    <div class="alerts__body">
+      <div class="tabs" role="tablist" aria-label="Alert types">
+        <button role="tab" id="tab1" aria-controls="pn1" aria-selected="true" data-i18n="al1">Routine</button>
+        <button role="tab" id="tab2" aria-controls="pn2" aria-selected="false" tabindex="-1" data-i18n="al2">Worth a look</button>
+        <button role="tab" id="tab3" aria-controls="pn3" aria-selected="false" tabindex="-1" data-i18n="al3">Check now</button>
+        <button role="tab" id="tab4" aria-controls="pn4" aria-selected="false" tabindex="-1" data-i18n="al4">Can’t see</button>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="pn1" aria-labelledby="tab1">
+        <div class="notif notif--quiet"><span class="notif__ic" aria-hidden="true"></span><div><p class="notif__t" data-i18n="n1t">Timeline only</p><p data-i18n="n1b">Playing in the room, a snack, a nap. Logged with a clip. No buzz on your phone.</p></div><span class="notif__time num">10:02</span></div>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="pn2" aria-labelledby="tab2" hidden>
+        <div class="notif"><span class="notif__ic" aria-hidden="true"></span><div><p class="notif__t" data-i18n="n2t">Something worth a look</p><p data-i18n="n2b">Crying has gone on for a while. Eyon says what it heard and links the clip. It does not guess why.</p></div><span class="notif__time num">10:20</span></div>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="pn3" aria-labelledby="tab3" hidden>
+        <div class="notif notif--hot"><span class="notif__ic" aria-hidden="true"></span><div><p class="notif__t" data-i18n="n3t">Check now</p><p data-i18n="n3b">Possible entry into a zone you marked. You and your caregiver are told together, with a clip and how sure Eyon is.</p></div><span class="notif__time num">13:41</span></div>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="pn4" aria-labelledby="tab4" hidden>
+        <div class="notif notif--gap"><span class="notif__ic" aria-hidden="true"></span><div><p class="notif__t" data-i18n="n4t">Eyon can’t see the crib</p><p data-i18n="n4b">Lens blocked or camera moved. This stays on screen and is never counted as “all clear”.</p></div><span class="notif__time num">12:20</span></div>
+      </div>
+      <p class="small" data-i18n="al_note">A prompt to look, not a diagnosis. Eyon does not replace an adult in the room.</p>
+    </div>
+  </div>
+</section>
+
+<section class="honest">
+  <div class="container honest__grid">
+    <p class="serif" data-i18n="serif">Never “nothing happened.” Never “safe all day.” Just what was seen, and what wasn’t.</p>
+    <ul class="points">
+      <li>
+        <h3 data-i18n="pt1h">Built around a SIM, not your router.</h3>
+        <p data-i18n="pt1">Cellular, so there is no Wi-Fi to set up. Battery life is still being measured.</p>
+      </li>
+      <li>
+        <h3 data-i18n="pt2h">Arabic and English first.</h3>
+        <p data-i18n="pt2">Written for Kuwaiti households and the people who help care for their children.</p>
+      </li>
+      <li>
+        <h3 data-i18n="pt3h">You choose who sees what.</h3>
+        <p data-i18n="pt3">Parents and caregivers get separate roles, and Eyon only records the zones you agree.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="power" aria-labelledby="power-h">
+  <div class="container power__grid">
+    <div class="how__head">
+      <h2 id="power-h" data-i18n="pw_h">How long on one charge?</h2>
+      <p class="lead" data-i18n="pw_lead">We don’t know yet, and we’d rather show the arithmetic than a promise.</p>
+    </div>
+    <div class="card" data-reveal>
+      <label for="watts" class="pw__label"><span data-i18n="pw_l">Average power draw</span> <output id="wOut" class="num">2.5 W</output></label>
+      <input class="scrub scrub--wide" id="watts" type="range" min="10" max="40" step="1" value="25">
+      <div class="pw__result">
+        <p class="pw__big num"><span id="hOut">9.6</span> <span data-i18n="pw_h_unit">hours</span></p>
+        <div class="pw__bar" aria-hidden="true"><i id="pwFill"></i><b class="pw__mark" style="--m:41.7"></b></div>
+        <p class="small pw__markl" data-i18n="pw_mark">Marker: a 10-hour target</p>
+      </div>
+      <p class="small" data-i18n="pw_note">Illustrative: a 30 Wh pack with 80% usable, so 24 Wh ÷ watts. Not a specification. Night vision, live view and weak signal all use more power.</p>
+    </div>
+  </div>
+</section>
+
+<section class="road" aria-labelledby="road-h">
+  <div class="container">
+    <h2 id="road-h" data-i18n="rd_h">Where Eyon is today.</h2>
+    <ol class="road__list">
+      <li class="is-now" data-reveal><span class="road__n num">1</span><h3 data-i18n="rd1h">Concept</h3><p data-i18n="rd1">Talking to parents and caregivers in Kuwait. This page is part of it.</p><span class="road__s" data-i18n="rd_now">We are here</span></li>
+      <li data-reveal style="--i:1"><span class="road__n num">2</span><h3 data-i18n="rd2h">Bench prototype</h3><p data-i18n="rd2">Existing hardware, the timeline and the gaps, measured on power and signal.</p></li>
+      <li data-reveal style="--i:2"><span class="road__n num">3</span><h3 data-i18n="rd3h">Shadow test</h3><p data-i18n="rd3">Alerts logged but not relied on, checked against what people saw.</p></li>
+      <li data-reveal style="--i:3"><span class="road__n num">4</span><h3 data-i18n="rd4h">Small family pilot</h3><p data-i18n="rd4">Only after privacy, consent and safety checks pass.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="faq" id="questions">
+  <div class="container faq__grid">
+    <h2 data-i18n="faq_h">Questions, answered plainly.</h2>
+    <div class="faq__list">
+      <details><summary data-i18n="f1q">Is Eyon a safety device?</summary><p data-i18n="f1a">No. It is not a medical device and it does not replace an adult in the room.</p></details>
+      <details><summary data-i18n="f2q">Can I buy it today?</summary><p data-i18n="f2a">Not yet. Eyon is an early concept, starting with Kuwait.</p></details>
+      <details><summary data-i18n="f3q">Does it work without home Wi-Fi?</summary><p data-i18n="f3a">That is the plan: a SIM or eSIM. We are testing signal and battery before we promise anything.</p></details>
+      <details><summary data-i18n="f4q">What happens when it can’t see?</summary><p data-i18n="f4a">It says so. A blocked lens or a weak signal shows up as a gap, never as “all clear”.</p></details>
+      <details><summary data-i18n="f5q">Who can watch the footage?</summary><p data-i18n="f5a">Only the people you invite, with roles you set. Eyon records only the zones and times you agree.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="join" id="join">
+  <div class="container join__grid">
+    <div>
+      <h2 data-i18n="j_h">Be first to try Eyon in Kuwait.</h2>
+      <p class="lead" data-i18n="j_lead">Leave your email and we will write when there is something real to show.</p>
+    </div>
+    <form class="signup" data-endpoint="" novalidate>
+      <label for="email" data-i18n="j_l">Email address</label>
+      <div class="signup__row">
+        <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-help">
+        <button class="btn" type="submit" data-i18n="j_b">Join the list</button>
+      </div>
+      <p class="signup__help" id="email-help" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="container foot__grid">
+    <p class="foot__brand">Eyon <span lang="ar" dir="rtl">عيون</span></p>
+    <p class="foot__note" data-i18n="foot">Eyon is a working name for a concept in early development. It is not yet a product or an offer. Sample data on this page is fictional.</p>
+  </div>
+</footer>
+
+<script src="v2.js"></script>
+</body>
+</html>
