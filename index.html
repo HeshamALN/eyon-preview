@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Eyon | Understand their day</title>
+<meta name="description" content="Eyon is a family-care camera concept that tells you what it saw, and what it missed.">
+<link rel="preload" href="fonts/ranade-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="container nav__row">
+    <a class="brand" href="#top" aria-label="Eyon home">Eyon <span class="brand__ar" lang="ar" dir="rtl">عيون</span></a>
+    <nav class="nav__links" aria-label="Page">
+      <a href="#how">How it works</a>
+      <a href="#questions">Questions</a>
+      <a class="btn btn--sm" href="#join">Join the early list</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="container hero__grid">
+    <div class="hero__text">
+      <h1>Understand their day.</h1>
+      <p class="lead">A family-care camera that says what it saw and what it missed.</p>
+      <div class="actions">
+        <a class="btn" href="#join">Join the early list</a>
+        <a class="textlink" href="#how">See a sample day</a>
+      </div>
+    </div>
+
+    <div class="stage" aria-label="A sample day on the Eyon timeline">
+      <div class="stage__sheet roll-wrap">
+        <p class="stage__note">Sample day, fictional data</p>
+        <div class="tl" role="group" aria-label="Timeline from 08:00 to 16:00">
+          <div class="tl__ruler" aria-hidden="true">
+            <span style="--t:0">08</span><span style="--t:12.5">09</span><span style="--t:25">10</span><span style="--t:37.5">11</span><span style="--t:50">12</span><span style="--t:62.5">13</span><span style="--t:75">14</span><span style="--t:87.5">15</span><span style="--t:100">16</span>
+          </div>
+
+          <div class="lane roll" data-lane="view">
+            <span class="lane__name">View</span>
+            <div class="clip clip--seen" style="--a:0;--b:100" aria-hidden="true"></div>
+            <input type="radio" name="pick" id="g1" class="pick">
+            <label for="g1" class="gap" style="--a:20.8;--b:26"><span class="visually-hidden">Gap G-001, 09:40 to 10:05, child not visible</span></label>
+            <input type="radio" name="pick" id="g3" class="pick">
+            <label for="g3" class="gap" style="--a:54.2;--b:57.3"><span class="visually-hidden">Gap G-003, 12:20 to 12:35, child not visible</span></label>
+          </div>
+
+          <div class="lane roll" data-lane="events">
+            <span class="lane__name">Events</span>
+            <input type="radio" name="pick" id="e9" class="pick" checked>
+            <label for="e9" class="ev ev--cry" style="--t:29.2">E-009</label>
+            <input type="radio" name="pick" id="e14" class="pick">
+            <label for="e14" class="ev ev--eat" style="--t:52.9">E-014</label>
+          </div>
+        </div>
+
+        <div class="panels" aria-live="polite">
+          <article data-panel="e9">
+            <p class="ph">E-009, 10:20</p>
+            <p>Crying heard. At 10:21 an adult approached. At 10:23 crying was no longer heard. Identity uncertain. Outcome not medically assessed.</p>
+          </article>
+          <article data-panel="e14">
+            <p class="ph">E-014, 12:14</p>
+            <p>Possible feeding activity visible. Quantity and intake unknown. A caregiver note, “lunch served”, is shown separately.</p>
+          </article>
+          <article data-panel="g1">
+            <p class="ph">Gap G-001, 09:40 to 10:05</p>
+            <p>Child not visible. Eyon draws no conclusion about this interval.</p>
+          </article>
+          <article data-panel="g3">
+            <p class="ph">Gap G-003, 12:20 to 12:35</p>
+            <p>Child not visible. No conclusion about feeding, activity or who was nearby.</p>
+          </article>
+        </div>
+        <p class="legend"><span class="legend__key" aria-hidden="true"></span>Hatched blocks are times Eyon could not see.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="container how__grid">
+    <div class="how__head">
+      <h2>Every line points to a clip.</h2>
+      <p class="lead">Eyon writes a short daily digest, and it only says what the footage can back up.</p>
+    </div>
+    <div class="how__stack">
+      <article class="card" data-reveal>
+        <h3>The daily digest</h3>
+        <dl class="rows">
+          <div><dt>Window</dt><dd class="num">08:00 to 16:00</dd></div>
+          <div><dt>Assessable</dt><dd class="num">7h 20m</dd></div>
+          <div><dt>Not assessable</dt><dd class="num">40m</dd></div>
+        </dl>
+        <p>No urgent event was detected in assessable intervals.</p>
+      </article>
+
+      <article class="card" data-reveal style="--i:1">
+        <h3>Ask your camera</h3>
+        <p class="q">“When did she last eat?”</p>
+        <p class="a">A possible feeding event was visible at 12:14. I can’t confirm how much she ate, or whether she ate later, because she was out of view from 12:20 to 12:35.</p>
+      </article>
+
+      <article class="card" data-reveal style="--i:2">
+        <h3>Coverage, at a glance</h3>
+        <dl class="rows">
+          <div><dt>Camera online</dt><dd>Yes</dd></div>
+          <div><dt>View usable</dt><dd>Yes</dd></div>
+          <div><dt>Child visible</dt><dd>No, last seen 12:20</dd></div>
+          <div><dt>Alerts can reach you</dt><dd>Yes</dd></div>
+        </dl>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="honest">
+  <div class="container honest__grid">
+    <p class="serif">Never “nothing happened.” Never “safe all day.” Just what was seen, and what wasn’t.</p>
+    <ul class="points">
+      <li>
+        <h3>Built around a SIM, not your router.</h3>
+        <p>Cellular, so there is no Wi-Fi to set up. Battery life is still being measured.</p>
+      </li>
+      <li>
+        <h3>Arabic and English first.</h3>
+        <p>Written for Kuwaiti households and the people who help care for their children.</p>
+      </li>
+      <li>
+        <h3>You choose who sees what.</h3>
+        <p>Parents and caregivers get separate roles, and Eyon only records the zones you agree.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="faq" id="questions">
+  <div class="container faq__grid">
+    <h2>Questions, answered plainly.</h2>
+    <div class="faq__list">
+      <details>
+        <summary>Is Eyon a safety device?</summary>
+        <p>No. It is not a medical device and it does not replace an adult in the room.</p>
+      </details>
+      <details>
+        <summary>Can I buy it today?</summary>
+        <p>Not yet. Eyon is an early concept, starting with Kuwait.</p>
+      </details>
+      <details>
+        <summary>Does it work without home Wi-Fi?</summary>
+        <p>That is the plan: a SIM or eSIM. We are testing signal and battery before we promise anything.</p>
+      </details>
+      <details>
+        <summary>What happens when it can’t see?</summary>
+        <p>It says so. A blocked lens or a weak signal shows up as a gap, never as “all clear”.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="join" id="join">
+  <div class="container join__grid">
+    <div>
+      <h2>Be first to try Eyon in Kuwait.</h2>
+      <p class="lead">Leave your email and we will write when there is something real to show.</p>
+    </div>
+    <form class="signup" data-endpoint="" novalidate>
+      <label for="email">Email address</label>
+      <div class="signup__row">
+        <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-help">
+        <button class="btn" type="submit">Join the list</button>
+      </div>
+      <p class="signup__help" id="email-help" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="container foot__grid">
+    <p class="foot__brand">Eyon <span lang="ar" dir="rtl">عيون</span></p>
+    <p class="foot__note">Eyon is a working name for a concept in early development. It is not yet a product or an offer. Sample data on this page is fictional. Private preview, please do not share.</p>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('form[data-endpoint]').forEach((form) => {
+  const input = form.querySelector('input'), help = form.querySelector('[aria-live]');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const ok = input.checkValidity();
+    input.toggleAttribute('aria-invalid', !ok);
+    if (!ok) { help.textContent = 'That address looks incomplete. Write it as name@example.com.'; input.focus(); return; }
+    if (!form.dataset.endpoint) { help.textContent = 'Nothing was sent: this form is not connected yet.'; return; }
+  });
+});
+const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -10% 0px' });
+document.querySelectorAll('[data-reveal]').forEach((el) => io.observe(el));
+</script>
+</body>
+</html>
